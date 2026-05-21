@@ -1,0 +1,353 @@
+/* Reset & Base Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #3d3435;
+    overflow-x: hidden;
+    background-color: #fcdad7; /* Warna dasar pink warm lembut */
+}
+
+.container {
+    width: 92%;
+    max-width: 950px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.text-center { text-align: center; }
+.hidden { display: none; }
+
+/* ========================================== */
+/* STYLING EFEK HUJAN HATI JATUH DI HP       */
+/* ========================================== */
+.heart-rain-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.rain-heart {
+    position: absolute;
+    top: -10%;
+    opacity: 0.4;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+    10% { opacity: 0.4; }
+    90% { opacity: 0.4; }
+    100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+}
+
+/* ========================================== */
+/* IKON KREATIF DI DALAM KOTAK SURAT (HP SAFE)*/
+/* ========================================== */
+.inner-icon {
+    position: absolute;
+    font-size: 1.6rem;
+    opacity: 0.5;
+    animation: goyangIkon 3s ease-in-out infinite;
+}
+.icon-top-left { top: 15px; left: 15px; }
+.icon-top-right { top: 15px; right: 15px; }
+.icon-bottom-left { bottom: 15px; left: 15px; }
+.icon-bottom-right { bottom: 15px; right: 15px; }
+
+@keyframes goyangIkon {
+    0% { transform: scale(1) rotate(0deg); }
+    50% { transform: scale(1.15) rotate(10deg); }
+    100% { transform: scale(1) rotate(0deg); }
+}
+
+/* ========================================== */
+/* STYLING FRAME 1: HALAMAN PEMBUKA           */
+/* ========================================== */
+.frame-pembuka {
+    height: 100vh;
+    background: linear-gradient(135deg, #f7d6c8 0%, #fcdad7 50%, #fff0ee 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    transition: opacity 0.5s ease;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 999;
+}
+
+.pembuka-content {
+    max-width: 650px;
+    position: relative;
+    z-index: 3;
+}
+
+.sparkle {
+    font-size: 2.5rem;
+    display: inline-block;
+    animation: goyangIkon 3s ease-in-out infinite;
+}
+
+.panggilan-sayang {
+    font-family: 'Dancing Script', cursive;
+    font-size: 3.5rem;
+    color: #b85c5c;
+    margin: 15px 0;
+}
+
+.sub-hero {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #6e5a5b;
+    margin-bottom: 35px;
+}
+
+.btn-buka {
+    display: inline-block;
+    padding: 14px 30px;
+    background-color: #ffffff;
+    color: #b85c5c;
+    border: none;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(184, 92, 92, 0.15);
+    transition: all 0.3s ease;
+}
+
+/* ========================================== */
+/* STYLING FRAME 2: HALAMAN UTAMA             */
+/* ========================================== */
+.frame-utama {
+    opacity: 0;
+    position: relative;
+}
+
+.surat-section {
+    padding: 80px 0 40px 0;
+}
+
+.letter-box {
+    background-color: rgba(255, 255, 255, 0.96);
+    padding: 45px 25px;
+    border-radius: 24px;
+    box-shadow: 0 15px 40px rgba(184, 92, 92, 0.08);
+    max-width: 750px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.heart-badge {
+    position: absolute;
+    top: -22px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 45px;
+    height: 45px;
+    background-color: #b85c5c;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.3rem;
+    box-shadow: 0 6px 15px rgba(184, 92, 92, 0.2);
+}
+
+.letter-box p {
+    font-size: 1.05rem;
+    line-height: 1.9;
+    color: #4a3e3f;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.letter-box strong { 
+    color: #b85c5c; 
+    font-weight: 700;
+}
+
+.signature {
+    text-align: right;
+    margin-top: 35px;
+}
+
+.signature p {
+    margin-bottom: 5px;
+    color: #8c7677;
+    font-size: 0.95rem;
+}
+
+.signature span {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2rem;
+    color: #b85c5c;
+    font-weight: bold;
+}
+
+/* 2. Section Polaroid Gallery */
+.polaroid-section {
+    padding: 60px 0;
+}
+
+.title-section {
+    font-family: 'Dancing Script', cursive;
+    text-align: center;
+    font-size: 2.8rem;
+    color: #b85c5c;
+    margin-bottom: 8px;
+}
+
+.sub-title {
+    text-align: center;
+    color: #7d6b6c;
+    margin-bottom: 40px;
+    font-size: 0.95rem;
+    padding: 0 10px;
+}
+
+.polaroid-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    justify-content: center;
+}
+
+.polaroid-card {
+    background-color: transparent;
+    width: 100%;
+    height: 360px;
+    perspective: 1000px;
+}
+
+.polaroid-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    transform-style: preserve-3d;
+}
+
+.polaroid-card:hover .polaroid-inner {
+    transform: rotateY(180deg);
+}
+
+/* Efek miring bawaan laptop, dinormalkan khusus HP via media query di bawah */
+.polaroid-card:nth-child(even) { transform: rotate(2deg); }
+.polaroid-card:nth-child(odd) { transform: rotate(-2deg); }
+
+.polaroid-front, .polaroid-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    background-color: #ffffff;
+    padding: 14px;
+    box-shadow: 0 10px 25px rgba(184, 92, 92, 0.06);
+    border-radius: 12px;
+    border: 1px solid #fcebe8;
+}
+
+.polaroid-front img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.polaroid-caption {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.3rem;
+    text-align: center;
+    color: #524445;
+    margin-top: 15px;
+}
+
+.polaroid-back {
+    background: linear-gradient(135deg, #fff5f2 0%, #fffbfb 100%);
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border: 2px dashed #e69a9a;
+    border-radius: 12px;
+}
+
+.polaroid-back h3 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.6rem;
+    color: #b85c5c;
+    margin-bottom: 10px;
+}
+
+.polaroid-back p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #524445;
+    text-align: center;
+}
+
+/* 3. Section Penutup */
+.penutup-section {
+    padding: 80px 0;
+}
+
+.floating-hearts {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.title-love {
+    font-size: 1.8rem;
+    color: #b85c5c;
+    margin-bottom: 12px;
+}
+
+.btn-love {
+    padding: 14px 35px;
+    background: linear-gradient(135deg, #b85c5c 0%, #d97e7e 100%);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 10px 20px rgba(184, 92, 92, 0.3);
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #3d3435;
+    color: #ebdcd9;
+    font-size: 0.8rem;
+}
+
+/* ========================================== */
+/* RESPONSIVE OPTIMIZATION KHUSUS HP         */
+/* ========================================== */
+@media (max-width: 600px) {
+    .panggilan-sayang { font-size: 2.8rem; }
+    .letter-box { padding: 35px 20px; }
+    .inner-icon { font-size: 1.3rem; opacity: 0.4; } /* Ukuran ikon dalam kotak mengecil menyesuaikan HP */
+    .polaroid-card { transform: none !important; height: 380px; }
+    .polaroid-front img { height: 270px; }
+}
